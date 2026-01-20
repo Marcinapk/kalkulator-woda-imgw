@@ -1,0 +1,58 @@
+[
+  {
+    "woj": "podkarpackie",
+    "powiat": "krośnieński",
+    "rzeka": "Wisłok",
+    "stacja": "Krosno",
+    "q_m3s": 1.8,
+    "data": "2024-11-01"
+  },
+  {
+    "woj": "podkarpackie",
+    "powiat": "krośnieński",
+    "rzeka": "Jasiołka",
+    "stacja": "Szczepańcowa",
+    "q_m3s": 0.9,
+    "data": "2024-11-01"
+  },
+  {
+    "woj": "podkarpackie",
+    "powiat": "jasielski",
+    "rzeka": "Wisłoka",
+    "stacja": "Jasło",
+    "q_m3s": 6.4,
+    "data": "2024-11-01"
+  },
+  {
+    "woj": "podkarpackie",
+    "powiat": "przemyski",
+    "rzeka": "San",
+    "stacja": "Przemyśl",
+    "q_m3s": 12.4,
+    "data": "2024-11-01"
+  },
+  {
+    "woj": "podkarpackie",
+    "powiat": "leżajski",
+    "rzeka": "San",
+    "stacja": "Leżajsk",
+    "q_m3s": 18.2,
+    "data": "2024-11-01"
+  },
+  {
+    "woj": "podkarpackie",
+    "powiat": "rzeszowski",
+    "rzeka": "Wisłok",
+    "stacja": "Rzeszów",
+    "q_m3s": 7.6,
+    "data": "2024-11-01"
+  },
+  {
+    "woj": "podkarpackie",
+    "powiat": "mielecki",
+    "rzeka": "Wisłoka",
+    "stacja": "Mielec",
+    "q_m3s": 9.1,
+    "data": "2024-11-01"
+  }
+]
